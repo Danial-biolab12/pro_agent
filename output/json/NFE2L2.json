@@ -1,0 +1,46 @@
+{
+  "protein": {
+    "symbol": "NFE2L2",
+    "uniprot_id": "",
+    "hgnc_id": "HGNC:7782",
+    "ncbi_gene_id": "4780",
+    "ensembl_id": "",
+    "species": "Homo sapiens",
+    "protein_sequence_ref": "",
+    "function_text": "",
+    "longevity_summary": ""
+  },
+  "structure": {
+    "alphafold_url": "",
+    "domains": [],
+    "motifs": []
+  },
+  "annotations": [
+    {
+      "seq_type": "AA",
+      "interval": {
+        "start": 0,
+        "end": 0
+      },
+      "modification": "",
+      "function_effect": "",
+      "longevity_association": "NA",
+      "evidence": [
+        {
+          "pmid": "",
+          "pmcid": "",
+          "figure": "",
+          "quote": ""
+        }
+      ],
+      "confidence": "low"
+    }
+  ],
+  "small_molecules": [],
+  "aging_links": [],
+  "longevitymap": [],
+  "provenance": {
+    "search_queries": [],
+    "timestamp_utc": "2025-10-09T17:25:13Z"
+  }
+}
