@@ -1,0 +1,14 @@
+{
+  "symbol": "NFE2L2",
+  "hgnc_id": "HGNC:7782",
+  "ncbi_gene_id": "4780",
+  "aliases": [
+    "NRF2",
+    "Nuclear factor (erythroid-derived 2)-like 2",
+    "Nuclear factor erythroid 2 like 2",
+    "ECH",
+    "IMD8",
+    "HUS"
+  ],
+  "species": "Homo sapiens"
+}
