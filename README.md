@@ -32,3 +32,36 @@ python3 scripts/generate_gene_templates.py data/nrf2.json --output-dir build
 
 The script records the generation timestamp (UTC) inside the master JSON file,
 which helps track refresh cycles as annotations evolve.
+
+## `gene_passport.py`
+
+`scripts/gene_passport.py` automates Steps A0–A1 of the workflow by
+normalising a gene/protein symbol against HGNC and building a concise passport
+summary with supporting identifiers.
+
+### Usage
+
+```bash
+python3 scripts/gene_passport.py NRF2 --indent 2
+```
+
+If you prefer an interactive prompt, omit the positional argument and the
+script will ask for the symbol at runtime:
+
+```bash
+python3 scripts/gene_passport.py --indent 2
+Enter gene/protein symbol: NRF2
+```
+
+The command prints a JSON document containing the stable identifiers required
+for downstream steps (`gene_protein`) together with the aggregated metadata
+(`passport`). The script queries the HGNC REST API and, when available, the NCBI
+Gene E-utilities endpoint. Provide your contact e-mail via `--email` (as
+recommended by NCBI) and an optional `--ncbi-api-key` if you have one to unlock
+higher request quotas.
+
+Ensure that `requests` is installed in your Python environment:
+
+```bash
+pip install requests
+```
